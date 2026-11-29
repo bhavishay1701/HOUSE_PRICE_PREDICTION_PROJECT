@@ -1,9 +1,1 @@
-€•      ]”(Œbedrooms”Œ	bathrooms”Œ
-sqft_living”Œsqft_lot”Œfloors”Œ
-waterfront”Œview”Œ	condition”Œgrade”Œ
-sqft_above”Œ
-sqft_basement”Œyr_built”Œyr_renovated”Œ zipcode”Œlat”Œlong”Œ
-sqft_living15”Œ
-sqft_lot15”Œ	sale_year”Œ
-sale_month”Œ	house_age”Œ
-was_renovated”e.
+
